@@ -1,0 +1,18 @@
+[project]
+name = "vdcm-logo-branding-every-hour"
+version = "0.1.0"
+description = "Scheduled VDCM logo toggler for linear encode/transcode services"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.33.1",
+    "urllib3>=2.6.3",
+]
+
+[project.scripts]
+vdcm-logo-scheduler = "main:main"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.20.0",
+]
